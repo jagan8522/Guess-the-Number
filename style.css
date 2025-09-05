@@ -1,0 +1,86 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  color: #333;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+
+#number{
+    color: rgb(175, 74, 48);
+}
+
+
+img {
+  width: 350px;
+  height: auto;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+input {
+  width: 200px;
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #555;
+  border-radius: 8px;
+  outline: none;
+  margin-bottom: 15px;
+  transition: border 0.3s ease;
+  text-align: center;
+}
+
+input:focus {
+  border-color: #4cafef;
+  box-shadow: 0 0 8px rgba(76, 175, 239, 0.5);
+}
+
+button {
+  background: #4cafef;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #3a9bdc;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 2px 4px 6px black;
+}
+
+
+
